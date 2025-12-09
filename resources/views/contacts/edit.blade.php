@@ -1,22 +1,34 @@
-@extends('contacts.layout')
+
+
+
+@extends('layouts.app')
+
+@section('title', 'Modifier le contact')
+
 @section('content')
-<div class="card">
-    <div class="card-header">Contactus Page</div>
-    <div class="card-body">
-
-        <form action="{{ url('contact/' .$contacts->id) }}" method="post">
-            {!! csrf_field() !!}
-            @method("PATCH")
-            <input type="hidden" name="id" id="id" value="{{$contacts->id}}" id="id" />
-            <label>Name</label></br>
-            <input type="text" name="name" id="name" value="{{$contacts->name}}" class="form-control"></br>
-            <label>Address</label></br>
-            <input type="text" name="address" id="address" value="{{$contacts->address}}" class="form-control"></br>
-            <label>Mobile</label></br>
-            <input type="text" name="mobile" id="mobile" value="{{$contacts->mobile}}" class="form-control"></br>
-            <input type="submit" value="Update" class="btn btn-success"></br>
-        </form>
-
-    </div>
+<div class="container">
+    <h1>Modifier le contact</h1>
+    <form action="{{ url('contacts/' . $contact->id) }}" method="POST">
+        @csrf
+        @method('PUT')
+        <div class="form-group">
+            <label for="name">Nom</label>
+            <input type="text" name="name" class="form-control" value="{{ $contact->name }}" required>
+        </div>
+        <div class="form-group">
+            <label for="address">Adresse</label>
+            <input type="text" name="address" class="form-control" value="{{ $contact->address }}" required>
+        </div>
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" name="email" class="form-control" value="{{ $contact->email }}" required>
+        </div>
+        <div class="form-group">
+            <label for="telephone">Téléphone</label>
+            <input type="text" name="telephone" class="form-control" value="{{ $contact->telephone }}" required>
+        </div>
+        <button type="submit" class="btn btn-success">Mettre à jour</button>
+    </form>
 </div>
-@stop
+@endsection
+

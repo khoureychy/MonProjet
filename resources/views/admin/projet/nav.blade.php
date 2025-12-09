@@ -38,7 +38,7 @@
 </aside>
 
 <div class="w-full flex flex-col h-screen overflow-y-hidden">
-    <!-- Desktop Header -->
+   
     <header class="w-full items-center bg-white py-2 px-6 hidden sm:flex">
         <div class="w-1/2"></div>
         <div x-data="{ isOpen: false }" class="relative w-1/2 flex justify-end">
@@ -49,7 +49,6 @@
         </div>
     </header>
 
-    <!-- Mobile Header & Nav -->
     <header x-data="{ isOpen: false }" class="w-full bg-sidebar py-5 px-6 sm:hidden">
         <div class="flex items-center justify-between">
             <a href="index.html" class="text-white text-3xl font-semibold uppercase hover:text-gray-300">Admin</a>
@@ -59,7 +58,7 @@
             </button>
         </div>
 
-        <!-- Dropdown Nav -->
+   
         <nav :class="isOpen ? 'flex': 'hidden'" class="flex flex-col pt-4">
             <a href="index.html" class="flex items-center active-nav-link text-white py-2 pl-4 nav-item">
                 <i class="fas fa-tachometer-alt mr-3"></i>
@@ -101,9 +100,7 @@
                 <i class="fas fa-arrow-circle-up mr-3"></i> Upgrade to Pro!
             </button>
         </nav>
-        <!-- <button class="w-full bg-white cta-btn font-semibold py-2 mt-5 rounded-br-lg rounded-bl-lg rounded-tr-lg shadow-lg hover:shadow-xl hover:bg-gray-300 flex items-center justify-center">
-                <i class="fas fa-plus mr-3"></i> New Report
-            </button> -->
+       
     </header>
 
 

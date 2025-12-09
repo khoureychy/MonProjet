@@ -1,16 +1,17 @@
-@extends('contacts.layout')
+
+
+
+@extends('layouts.app')
+
+@section('title', 'Voir le contact')
+
 @section('content')
-<div class="card">
-    <div class="card-header">Contactus Page</div>
-    <div class="card-body">
-
-        <div class="card-body">
-            <h5 class="card-title">Name : {{ $contacts->name }}</h5>
-            <p class="card-text">Address : {{ $contacts->address }}</p>
-            <p class="card-text">Phone : {{ $contacts->mobile }}</p>
-        </div>
-
-        </hr>
-
-    </div>
+<div class="container">
+    <h1>{{ $contact->name }}</h1>
+    <p>Adresse: {{ $contact->address }}</p>
+    <p>Email: {{ $contact->email }}</p>
+    <p>Téléphone: {{ $contact->telephone }}</p>
+    <a href="{{ url('contacts') }}" class="btn btn-secondary">Retour</a>
 </div>
+@endsection
+

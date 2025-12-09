@@ -3,93 +3,64 @@
 namespace App\Http\Controllers;
 
 use App\Models\Contact;
-use Illuminate\Http\Request;
+use Illuminate\Http\Request as HttpRequest; // Alias pour éviter les conflits
+use App\Http\Controllers\Controller;
 
 class ContactController extends Controller
 {
-    /**
-     * Display a listing of the resource.
-     *
-     * @return \Illuminate\Http\Response
-     */
     public function index()
     {
         $contacts = Contact::all();
-        return view('admin.home')->with('contacts', $contacts);
+        return view('admin.home', compact('contacts'));
     }
 
-    /**
-     * Show the form for creating a new resource.
-     *
-     * @return \Illuminate\Http\Response
-     */
     public function create()
     {
         return view('contacts.create');
     }
 
-
-    /**
-     * Store a newly created resource in storage.
-     *
-     * @param  \Illuminate\Http\Request  $request
-     * @return \Illuminate\Http\Response
-     */
-    public function store(Request $request)
+    public function store(HttpRequest $request) // Utilisation de l'alias HttpRequest
     {
-        $input = $request->all();
-        Contact::create($input);
-        return redirect('contact')->with('flash_message', 'Contact Addedd!');
+        $request->validate([
+            'name' => 'required',
+            'address' => 'required',
+            'email' => 'required|email',
+            'telephone' => 'required',
+        ]);
+
+        Contact::create($request->all());
+
+        return redirect()->route('contacts.index')->with('success', 'Contact créé avec succès.');
     }
 
-    /**
-     * Display the specified resource.
-     *
-     * @param  int  $id
-     * @return \Illuminate\Http\Response
-     */
-    public function show($id)
+    public function show(Contact $contact)
     {
-        $contact = Contact::find($id);
-        return view('contacts.show')->with('contacts', $contact);
+        return view('contacts.show', compact('contact'));
     }
 
-    /**
-     * Show the form for editing the specified resource.
-     *
-     * @param  int  $id
-     * @return \Illuminate\Http\Response
-     */
-    public function edit($id)
+    public function edit(Contact $contact)
     {
-        $contact = Contact::find($id);
-        return view('contacts.edit')->with('contacts', $contact);
+        return view('contacts.edit', compact('contact'));
     }
 
-    /**
-     * Update the specified resource in storage.
-     *
-     * @param  \Illuminate\Http\Request  $request
-     * @param  int  $id
-     * @return \Illuminate\Http\Response
-     */
-    public function update(Request $request, $id)
+    public function update(HttpRequest $request, Contact $contact) // Utilisation de l'alias HttpRequest
     {
-        $contact = Contact::find($id);
-        $input = $request->all();
-        $contact->update($input);
-        return redirect('contact')->with('flash_message', 'Contact Updated!');
+        $request->validate([
+            'name' => 'required',
+            'address' => 'required',
+            'email' => 'required|email',
+            'telephone' => 'required',
+        ]);
+
+        $contact->update($request->all());
+
+        return redirect()->route('contacts.index')->with('success', 'Contact mis à jour avec succès.');
     }
 
-    /**
-     * Remove the specified resource from storage.
-     *
-     * @param  int  $id
-     * @return \Illuminate\Http\Response
-     */
-    public function destroy($id)
+    public function destroy(Contact $contact)
     {
-        Contact::destroy($id);
-        return redirect('contact')->with('flash_message', 'Contact deleted!');
+        $contact->delete();
+
+        return redirect()->route('contacts.index')->with('success', 'Contact supprimé avec succès.');
     }
 }

@@ -28,7 +28,7 @@
     <header id="header" class="fixed-top">
         <div class="container d-flex align-items-center justify-content-between">
 
-            <h1 class="logo"><a href="index.html">OSC-FEMME</a></h1>
+            <h1 class="logo"><a href="index.html">COMPU-TECH</a></h1>
             <nav id="navbar" class="navbar">
                 <ul>
                     <li><a class="nav-link scrollto active" href="/">Accueil</a></li>
@@ -43,7 +43,7 @@
     <section id="hero" class="d-flex align-items-center">
 
         <div class="container d-flex flex-column align-items-center justify-content-center" data-aos="fade-up">
-            <h1>L association nous les femmes </h1>
+            <h1>ACCREDITE PAR LE 3FPT </h1>
             <h2></h2>
             <a href="#about" class="btn-get-started scrollto">Faire une demande</a>
             <img src="assets/img/hero-img.png" class="img-fluid hero-img" alt="" data-aos="zoom-in" data-aos-delay="150">
@@ -57,9 +57,9 @@
 
                 <div class="section-title">
                     <h2>Nos Activités</h2>
-                    <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint
-                        consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit
-                        in iste officiis commodi quidem hic quas.</p>
+                    <p>Basé à Dakar depuis 2015, Computech Institute se concentre sur la recherche et la formation en cybersécurité, 
+                        la lutte contre la désinformation, les coupures d'Internet, et la promotion des droits numériques et de la démocratie via les TIC.
+                         Leurs activités incluent des formations techniques, la sensibilisation, la recherche et le plaidoyer​ (Au Senegal)​​ (OONI)​.</p>
                 </div>
 
                 <div class="row content">
@@ -67,16 +67,12 @@
                         <img src="assets/img/features-1.png" class="img-fluid" alt="">
                     </div>
                     <div class="col-md-7 pt-4" data-aos="fade-left" data-aos-delay="100">
-                        <h3>Voluptatem dignissimos provident quasi corporis voluptates sit assumenda.</h3>
-                        <p class="fst-italic">
-                            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-                            dolore
-                            magna aliqua.
-                        </p>
+                        <h3>General Computech</h3>
+                        
                         <ul>
-                            <li><i class="bi bi-check"></i> Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
-                            <li><i class="bi bi-check"></i> Duis aute irure dolor in reprehenderit in voluptate velit.</li>
-                            <li><i class="bi bi-check"></i> Ullam est qui quos consequatur eos accusamus.</li>
+                            <li><i class="bi bi-check"></i> Cyber Sécurité et Cyber Défense : Sécurité des systèmes d'information et protection contre les cybermenaces.</li>
+                            <li><i class="bi bi-check"></i>Systèmes d'Information Géographique (SIG) : Cartographie, expertise géomatique, et développement de villes intelligentes..</li>
+                            <li><i class="bi bi-check"></i> Infrastructure IT et Virtualisation : Installation et gestion de matériel serveur, câblage réseau, datacenters, etc.</li>
                         </ul>
                     </div>
                 </div>
@@ -85,42 +81,6 @@
             </div>
         </section>
 
-        <footer id="footer">
-
-            <div class="footer-top">
-                <div class="container">
-                    <div class="row">
-                        <div class="col-lg-4 col-md-6 footer-newsletter">
-                            <h4>Join Our Newsletter</h4>
-                            <p>Tamen quem nulla quae legam multos aute sint culpa legam noster magna</p>
-                            <form action="" method="post">
-                                <input type="email" name="email"><input type="submit" value="Subscribe">
-                            </form>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
-
-            <div class="container d-md-flex py-4">
-
-                <div class="me-md-auto text-center text-md-start">
-                    <div class="copyright">
-                        &copy; Copyright <strong><span>Epsilon</span></strong>.
-                    </div>
-                    <div class="credits">
-                        Designed by <a href="">EpsilonCoder</a>
-                    </div>
-                </div>
-                <div class="social-links text-center text-md-right pt-3 pt-md-0">
-                    <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
-                    <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
-                    <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
-                    <a href="#" class="google-plus"><i class="bx bxl-skype"></i></a>
-                    <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
-                </div>
-            </div>
-        </footer>
 
         <div id="preloader"></div>
         <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>

@@ -1,7 +1,7 @@
-@include('admin.template.head')
+@include('admin.projet.head')
 
-@include('admin.template.nav')
+@include('admin.projet.nav')
 
 
 
-@include('admin.template.script')
+@include('admin.projet.script')

@@ -2,13 +2,19 @@
 
 namespace App\Models;
 
-use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
 
 class Contact extends Model
 {
     use HasFactory;
-    protected $table = 'contacts';
-    protected $primaryKey = 'id';
-    protected $fillable = ['name', 'address', 'mobile'];
+
+    // Les colonnes qui peuvent être assignées en masse
+    protected $fillable = [
+        'name',
+        'address',
+        'email',
+        'telephone'
+    ];
 }
+
